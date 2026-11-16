@@ -22,9 +22,9 @@ console.log(r2);
 
 function formatearTitularPartida(cadenaNoticiaRaw, codigoECO) {
 
-    const textoLimpio= cadenaNoticiaRaw.trim().replaceAll("_"," ").toLowerCase();
+    const textoLimpio= cadenaNoticiaRaw.trim().replaceAll("-"," ").toLowerCase();
 
-    const ecoFmt
+    const ecoFmt=codigoECO.padStart(4,"E");
 
     return `[${ecoFmt}] ${textoLimpio}`;
 }

@@ -23,6 +23,7 @@ console.log(r3);
 
 function evaluarLicenciaArbitro(fechaEmisionIso, vigenciaAnos, fechaControlIso)  {
 
+    let suma= fechaEmisionIso + vigenciaAnos;
 
 
 
