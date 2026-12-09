@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DWEC RA5 - Bloque 2: Propagación, Event y Delegación</title>
+    <link rel="stylesheet" href="css/styles-b2.css">
+</head>
+<body>
+    <div class="contenedor-app">
+        <header class="cabecera-torneo">
+            <h1>Torneo de Ajedrez Web FIDE — DWEC</h1>
+            <p class="subtitulo">UT5 / RA5 · Bloque 2: Propagación (Captura/Burbujeo), Objeto Event y Delegación</p>
+        </header>
+
+        <main class="panel-principal">
+            <!-- Visor de Coordenada y Telemetría -->
+            <section class="panel-telemetria">
+                <div class="caja-dato">
+                    <span class="etiqueta">CASILLA BAJO EL PUNTERO</span>
+                    <div id="visor-pos" class="valor-dato">--</div>
+                </div>
+                <div class="caja-dato">
+                    <span class="etiqueta">INSPECCIÓN DE EVENTO</span>
+                    <div id="consola-eventos" class="valor-consola">Haz clic en una casilla o pieza...</div>
+                </div>
+            </section>
+
+            <!-- Tablero 4x4 de Práctica con Piezas Anidadas (e.target vs closest) -->
+            <section class="seccion-tablero">
+                <div id="tablero" class="tablero-ajedrez">
+                    <div class="casilla blanca" id="casilla-a4" data-pos="a4"><span class="pieza" data-pieza="torre-n">♜</span></div>
+                    <div class="casilla negra" id="casilla-b4" data-pos="b4"></div>
+                    <div class="casilla blanca" id="casilla-c4" data-pos="c4"></div>
+                    <div class="casilla negra" id="casilla-d4" data-pos="d4"><span class="pieza" data-pieza="dama-n">♛</span></div>
+
+                    <div class="casilla negra" id="casilla-a3" data-pos="a3"></div>
+                    <div class="casilla blanca" id="casilla-b3" data-pos="b3"><span class="pieza" data-pieza="peon-n">♟</span></div>
+                    <div class="casilla negra" id="casilla-c3" data-pos="c3"></div>
+                    <div class="casilla blanca" id="casilla-d3" data-pos="d3"></div>
+
+                    <div class="casilla blanca" id="casilla-a2" data-pos="a2"></div>
+                    <div class="casilla negra" id="casilla-b2" data-pos="b2"></div>
+                    <div class="casilla blanca" id="casilla-c2" data-pos="c2"><span class="pieza" data-pieza="peon-b">♙</span></div>
+                    <div class="casilla negra" id="casilla-d2" data-pos="d2"></div>
+
+                    <div class="casilla negra" id="casilla-a1" data-pos="a1"><span class="pieza" data-pieza="rey-b">♔</span></div>
+                    <div class="casilla blanca" id="casilla-b1" data-pos="b1"></div>
+                    <div class="casilla negra" id="casilla-c1" data-pos="c1"><span class="pieza" data-pieza="alfil-b">♗</span></div>
+                    <div class="casilla blanca" id="casilla-d1" data-pos="d1"></div>
+                </div>
+            </section>
+
+            <!-- Zona de Pruebas de Propagación, stopPropagation y preventDefault -->
+            <section class="panel-pruebas">
+                <div id="contenedor-protegido" class="caja-propagacion">
+                    <span>Contenedor Padre (Arbitraje)</span>
+                    <a href="https://handbook.fide.com" id="enlace-reglamento" class="btn btn-alerta">
+                        Abrir Reglamento FIDE (Protegido)
+                    </a>
+                </div>
+
+                <div id="zona-fases" class="caja-propagacion">
+                    <span>Zona de Fases (Captura vs Burbujeo)</span>
+                    <button type="button" id="btn-disparar-fases" class="btn btn-primario">
+                        Probar Flujo de Fases
+                    </button>
+                    <div id="salida-fases" class="valor-consola">Orden: (pulsa el botón)</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Para probar la solución directamente, cambia src a "app-b2-solucion.js" -->
+   <!-- <script src="src/bloque02/app-b2.js" defer></script> -->
+    <script src="src/bloque02/app-b2-solucion.js" defer></script>
+</body>
+</html>

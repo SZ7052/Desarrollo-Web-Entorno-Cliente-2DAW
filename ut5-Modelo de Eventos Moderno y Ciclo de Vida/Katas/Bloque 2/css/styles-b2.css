@@ -1,0 +1,158 @@
+/* Estilos base en tema oscuro para Bloque 2: Propagación y Delegación */
+:root {
+    --bg-dark: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --primary: #3b82f6;
+    --accent: #8b5cf6;
+    --warning: #f59e0b;
+    --emerald: #10b981;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+}
+
+.contenedor-app {
+    width: 100%;
+    max-width: 920px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+}
+
+.cabecera-torneo {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 1rem;
+}
+
+.cabecera-torneo h1 { font-size: 1.75rem; color: #60a5fa; margin-bottom: 0.4rem; }
+.subtitulo { color: var(--text-muted); font-size: 0.95rem; }
+
+.panel-telemetria {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.caja-dato {
+    background-color: #0b1120;
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.etiqueta {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.05em;
+}
+
+.valor-dato {
+    font-family: "Courier New", monospace;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.valor-consola {
+    font-family: "Courier New", monospace;
+    font-size: 0.9rem;
+    color: #4ade80;
+    word-break: break-word;
+}
+
+.seccion-tablero {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.75rem;
+}
+
+.tablero-ajedrez {
+    display: grid;
+    grid-template-columns: repeat(4, 76px);
+    grid-template-rows: repeat(4, 76px);
+    border: 4px solid #64748b;
+    border-radius: 6px;
+}
+
+.casilla {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.casilla.blanca { background-color: #cbd5e1; color: #0f172a; }
+.casilla.negra { background-color: #475569; color: #f8fafc; }
+
+.casilla.resaltada {
+    background-color: #fde047 !important;
+    color: #0f172a;
+}
+
+.casilla.seleccionada {
+    box-shadow: inset 0 0 0 4px var(--emerald);
+}
+
+.pieza {
+    font-size: 2.3rem;
+    line-height: 1;
+}
+
+.panel-pruebas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.caja-propagacion {
+    background-color: #0b1120;
+    border: 1px dashed var(--card-border);
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.caja-propagacion span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.btn {
+    padding: 0.65rem 1rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+}
+
+.btn-primario { background-color: var(--primary); color: white; }
+.btn-alerta { background-color: var(--warning); color: #0f172a; }

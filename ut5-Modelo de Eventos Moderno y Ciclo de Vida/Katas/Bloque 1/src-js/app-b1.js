@@ -18,6 +18,9 @@
 function inicializarSalaTorneo(onListoCallback) {
     // TODO: Implementar comprobación defensiva de document, registro en DOMContentLoaded y retorno booleano
     return false;
+
+
+
 }
 
 /**
@@ -30,6 +33,8 @@ function inicializarSalaTorneo(onListoCallback) {
  */
 function configurarBotonPausa(btnElement, estadoInicial = false) {
     // TODO: Registrar listener 'click' con toggle de estado sin usar propiedades onclick
+
+
 }
 
 /**
