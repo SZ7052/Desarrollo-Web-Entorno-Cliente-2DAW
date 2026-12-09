@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DWEC RA5 - Bloque 1: Modelo de Eventos en Ajedrez Web</title>
+    <link rel="stylesheet" href="../css/styles-b1.css">
+</head>
+<body>
+    <div class="contenedor-app">
+        <header class="cabecera-torneo">
+            <h1>Torneo de Ajedrez Web FIDE — DWEC</h1>
+            <p class="subtitulo">UT5 / RA5 · Bloque 1: Modelo de Eventos y Manejadores Modernos</p>
+        </header>
+
+        <main class="panel-principal">
+            <!-- Sección de Relojes Digitales -->
+            <section class="seccion-relojes">
+                <div class="tarjeta-reloj blancas" id="caja-blancas">
+                    <span class="etiqueta-jugador">BLANCAS (Rey Blanco)</span>
+                    <div class="display-tiempo" id="display-blancas">05:00</div>
+                </div>
+                <div class="separador-vs">VS</div>
+                <div class="tarjeta-reloj negras" id="caja-negras">
+                    <span class="etiqueta-jugador">NEGRAS (Rey Negro)</span>
+                    <div class="display-tiempo" id="display-negras">05:00</div>
+                </div>
+            </section>
+
+            <!-- Botonera de Control -->
+            <section class="panel-botones">
+                <button type="button" id="btn-iniciar" class="btn btn-primario">INICIAR RELOJ</button>
+                <button type="button" id="btn-pausa" class="btn btn-secundario">PAUSAR</button>
+                <button type="button" id="btn-cambiar-turno" class="btn btn-acento">CAMBIAR TURNO</button>
+                <button type="button" id="btn-girar-tablero" class="btn btn-contorno">GIRAR TABLERO</button>
+                <button type="button" id="btn-acta-partida" class="btn btn-alerta">FIRMAR ACTA INICIO</button>
+                <button type="button" id="btn-finalizar" class="btn btn-peligro">FINALIZAR PARTIDA</button>
+            </section>
+
+            <!-- Consola de Telemetría y Estado -->
+            <section class="seccion-consola">
+                <h2>Consola de Eventos y Arbitraje</h2>
+                <div id="consola-estado" class="terminal-consola">Esperando carga del DOM...</div>
+            </section>
+
+            <!-- Tablero de Demostración Visual -->
+            <section class="seccion-tablero">
+                <div id="tablero" class="tablero-ajedrez">
+                    <div class="casilla blanca" id="casilla-e1" data-pos="e1">♔</div>
+                    <div class="casilla negra" id="casilla-d1" data-pos="d1">♕</div>
+                    <div class="casilla negra" id="casilla-e8" data-pos="e8">♚</div>
+                    <div class="casilla blanca" id="casilla-d8" data-pos="d8">♛</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Script de la aplicación (defer garantiza ejecución ordenada tras parseo) -->
+  <script src="../src-js/app-b1.js" defer></script>
+    <!--    <script src="src1/app-b1-solucion.js" defer></script> -->
+  </body>
+  </html>
